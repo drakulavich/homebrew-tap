@@ -3,8 +3,8 @@ class KeshaVoiceKit < Formula
   homepage "https://github.com/drakulavich/kesha-voice-kit"
   # Release rewrites this pin; CI's homebrew-formula lane instead builds a git-archive of HEAD,
   # so `install` must stage only paths that exist at HEAD (#924).
-  url "https://github.com/drakulavich/kesha-voice-kit/archive/refs/tags/v2.9.0.tar.gz"
-  sha256 "12c1145a2dd08a5852980c86dbfd12c01913b4c8dbacfe9dbf69b76f6772557b"
+  url "https://github.com/drakulavich/kesha-voice-kit/archive/refs/tags/v2.10.0.tar.gz"
+  sha256 "8e1e3f90f92fc90ecb0b60d0563dc1ccdd67d3a04117095727c144b0ad996ea3"
   license "MIT"
 
   depends_on "bun"
